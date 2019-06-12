@@ -20,7 +20,7 @@ For *Linux* distributions, Python is normally included and can be upgraded to th
 During the installation process make sure to select the option to add Python to your system PATH. By doing so, you will be able to use and call Python functions from the command line in a more easy and convenient way.
 ====
 
-image::..\python-installation.png[]
+image::python-installation.png[]
 
 Once you have installed Python in your system you can check with `python -v` or `python3 -v` on the Command Line, depending on your OS and version.
 
@@ -231,7 +231,7 @@ class Person():
 
 For creating an object of `Person` class:
 
- >>> peter = Person('Peter', 25)  
+ >>> peter = Person('Peter', 25)
 
 However, if you try to print the object, you will get just a pointer for that object in memory:
 
