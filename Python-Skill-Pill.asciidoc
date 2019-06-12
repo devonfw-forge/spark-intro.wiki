@@ -34,7 +34,7 @@ Once you have succesfully installed Python in your system you can start executin
 
 To open the interpreter, simply type `python` (or `python file.py` to run a script) on your Command Line interface.
 
-image::python-shell.png[]
+image::python-shell.PNG[]
 
 Now you are ready to execute some code. Only basic functionalities are introduced in this doc; for more advanced information you can read the *Python Projects by Laura Cassell, Alan Gauld* book on Skillport.
 
