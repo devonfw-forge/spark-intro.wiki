@@ -231,7 +231,7 @@ class Person():
 
 To create an object of `Person` class:
 
- >>> peter = Person('Peter', 25)  
+ >>> peter = Person('Peter', 25)
 
 However, if you try to print the object, you will get just a pointer for that object in memory:
 
