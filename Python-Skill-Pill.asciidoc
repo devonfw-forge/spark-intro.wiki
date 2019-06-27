@@ -26,7 +26,9 @@ Once you have installed Python in your system, you can check with `python -v` or
 
 [NOTE]
 ====
-Your OS distribution may come with Python preinstalled, make sure that you are using the last distribution, or at least a 3.x version. Old 2.x versions might have more compatibilty with some third-party libraries, however syntax is different from 3.x versions and newer versions have more features, bug fixes and refinements.
+Your OS distribution may come with Python preinstalled, make sure that you are using the last distribution, or at least a 3.x version. Old 2.x versions might have more compatibility with some third-party libraries, however syntax is different from 3.x versions and newer versions have more features, bug fixes and refinements.
+
+Read more about choosing between Python 2.x or 3.x in this https://wiki.python.org/moin/Python2orPython3[link]. You might be using Python 3.x in most of the cases, taking advantage of using the core functions optimized; and Python 2.x for projects where your deployment environment is not under your control or when using libraries that still not have support for Python 3.x.
 ====
 
 === Simple functions and types with Python
@@ -231,7 +233,7 @@ class Person():
 
 To create an object of `Person` class:
 
- >>> peter = Person('Peter', 25)  
+ >>> peter = Person('Peter', 25)
 
 However, if you try to print the object, you will get just a pointer for that object in memory:
 
@@ -355,6 +357,8 @@ image::python-source-folder.PNG[]
 
 You can choose any IDE of your convenience for developing with Python.
 
-Sublime Text, Atom and Visual Studio Code include extensions for dealing with Python. Eclipse has a PyDev extension to develope with Python.
+Sublime Text, Atom and most common code editors include extensions for dealing with Python. Eclipse has a PyDev extension to develope with Python.
 
-However, we recommend to use https://www.jetbrains.com/pycharm/[PyCharm] Community from the JetBrains family as it is the most optimized and complete IDE, with Smart Assistance on code completion and error detection, and focused on Boosting Productivity and Code Quality.
+A great editor for Python is https://www.jetbrains.com/pycharm/[PyCharm Community] from the JetBrains family as it is the most optimized and complete IDE, with Smart Assistance on code completion and error detection, and focused on Boosting Productivity and Code Quality.
+
+As an alternative we recommend Visual Studio Code with the https://code.visualstudio.com/docs/languages/python[Microsoft Python extension] as it is a very flexible and optimized code editor from Microsoft that includes IntelliSense autocompleter and syntax highlighter that provides smart completions that will make you more productive.
